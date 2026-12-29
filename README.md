@@ -18,6 +18,6 @@ Your first five maps are free, then you get one free map every day, for as long 
 
 ## Help
 
-Ask on [r/Beam2AC](https://www.reddit.com/r/Beam2AC/) or [Discord](https://discord.gg/GGgyatmWqg), or email [contact@beam2ac.eu](mailto:contact@beam2ac.eu). For a map that fails, include its name and the message from the app. For payments and license keys, please use email. [Terms, refunds and privacy](https://beam2ac.eu/legal.html).
+Ask on [r/Beam2AC](https://www.reddit.com/r/Beam2AC/) or [Discord](https://discord.gg/GGgyatmWqg), or email [contact@beam2ac.eu](mailto:contact@beam2ac.eu). For a map that fails, include its name and the message from the app. For payments and license keys, please use email. Videos are on [YouTube](https://www.youtube.com/@beam2ac). [Terms, refunds and privacy](https://beam2ac.eu/legal.html).
 
 Independent project. Not affiliated with BeamNG GmbH or Kunos Simulazioni. The app includes Python, NumPy, Pillow, msgpack and zstandard, whose license files are inside the app package.
